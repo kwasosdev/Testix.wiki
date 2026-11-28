@@ -1,5 +1,3 @@
-# Kernlang Scripting Guide
-
 **Kernlang** (`.kl`) is a lightweight line-oriented scripting language built into Testix OS (`libsys/include/kernlang.hpp` and `/bin/kernlang`).
 
 ## Supported Commands
