@@ -1,5 +1,3 @@
-# Architecture & Memory Map
-
 Testix OS uses a **Higher-Half Monolithic Kernel** with strict hardware isolation (`Ring 0` kernel vs. `Ring 3` user processes) via `x86_64` 4-level paging.
 
 ## Virtual Address Space Layout
