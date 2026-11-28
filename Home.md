@@ -5,7 +5,7 @@ Welcome to the official documentation for **Testix OS** — a modular 64-bit (`x
 ## Documentation Pages
 
 1. **[[Architecture & Memory Map]]** — Higher-half kernel layout, GDT/IDT/TSS, 4-level paging, and preemptive multitasking.
-2. **[[Syscall ABI]]** — Complete reference of kernel system calls, register conventions, and Ring 3 argument passing.
+2. **[[Syscalls ABI]]** — Complete reference of kernel system calls, register conventions, and Ring 3 argument passing.
 3. **[[Userspace, VFS, man System]]** — How `init`, `shell`, `libsys`, `binutils`, and the in-memory `ustar` VFS work together.
 4. **[[Kernlang Scripting Guide]]** — Syntax and commands for writing `.kl` automation scripts.
 5. **[[Building & Running in QEMU]]** — Dependencies and build instructions for Linux and macOS (UEFI & Legacy BIOS).
