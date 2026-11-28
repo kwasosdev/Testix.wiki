@@ -1,5 +1,3 @@
-# Building & Running in QEMU
-
 ## Prerequisites
 
 - **Arch Linux**: `sudo pacman -S base-devel nasm xorriso limine edk2-ovmf qemu-system-x86`
