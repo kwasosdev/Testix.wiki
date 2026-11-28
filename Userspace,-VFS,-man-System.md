@@ -1,5 +1,3 @@
-# Userspace, VFS & `man` System
-
 Testix OS separates system responsibilities across modular user-space components built against **`libsys`**.
 
 ## Core Components
