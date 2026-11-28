@@ -1,5 +1,3 @@
-# System Call ABI (`int 0x80`)
-
 User programs invoke kernel services via software interrupt **`int 0x80`**.
 
 ## Calling Convention
